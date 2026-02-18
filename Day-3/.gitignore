@@ -1,0 +1,9 @@
+.venv
+.env
+_pycache_/
+*.pyc
+*.pyo
+.DS_Store
+
+*.py[cod]
+*$py.class
